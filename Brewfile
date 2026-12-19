@@ -24,7 +24,7 @@ brew "gettext"
 brew "chafa"
 brew "chezmoi"
 brew "cmake"
-brew "codex"
+cask "codex"
 brew "eza"
 brew "faad2"
 brew "ffmpeg"
@@ -77,11 +77,10 @@ brew "tw93/tap/mole"
 cask "aionui"
 cask "alt-tab"
 cask "android-platform-tools"
-cask "rokartur/betteraudio/betteraudio"
 cask "bettertouchtool"
 cask "blip"
 cask "chromedriver"
-cask "claude-code"
+cask "claude-code@latest"
 cask "cog-app"
 cask "cold-turkey-blocker"
 cask "commander"
@@ -99,13 +98,10 @@ cask "iterm2"
 cask "jordanbaird-ice"
 cask "tw93/tap/kakuku"
 cask "sozercan/kaset/kaset"
-cask "maccy"
 cask "mactex"
-cask "neohtop"
 cask "obsidian"
 cask "openclaw"
 cask "reamp"
-cask "stats"
 cask "supacode"
 cask "tailscale-app"
 cask "visual-studio-code"
@@ -116,7 +112,6 @@ mas "iMovie", id: 408981434
 mas "Infuse", id: 1136220934
 mas "Jump Desktop", id: 524141863
 mas "Keynote", id: 409183694
-mas "Magnet", id: 441258766
 mas "Menu Drop", id: 6754022187
 mas "Numbers", id: 409203825
 mas "Pages", id: 409201541
