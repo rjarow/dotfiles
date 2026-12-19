@@ -79,21 +79,21 @@ bind -T copy-mode-vi y send-keys -X copy-pipe-and-cancel "~/osc52copy.sh"
 bind -T copy-mode-vi MouseDragEnd1Pane send-keys -X copy-pipe-and-cancel "~/osc52copy.sh"
 bind -T copy-mode MouseDragEnd1Pane send-keys -X copy-pipe-and-cancel "~/osc52copy.sh"
 
-# ---- Status bar ----
+# ---- Status bar (amber-crt-vintage-v2 — phosphor monoamber) ----
 set -g status-position bottom
-set -g status-style 'bg=#1e1e2e fg=#cdd6f4'
+set -g status-style 'bg=#0e0f0a fg=#b09767'
 set -g status-interval 5
 set -g status-left-length 40
 set -g status-right-length 60
-set -g status-left '#[fg=#1e1e2e,bg=#89b4fa,bold] #S #[fg=#89b4fa,bg=#1e1e2e] '
-set -g status-right '#[fg=#6c7086]#{?client_prefix,#[fg=#f38ba8] PREFIX ,}#[fg=#a6adc8]#H #[fg=#6c7086]| #[fg=#a6adc8]%b %d %H:%M '
-setw -g window-status-current-format '#[fg=#1e1e2e,bg=#89b4fa,bold] #I:#W#{?window_zoomed_flag, Z,} #[fg=#89b4fa,bg=#1e1e2e]'
-setw -g window-status-format '#[fg=#6c7086] #I:#W '
+set -g status-left '#[fg=#0e0f0a,bg=#ffb347,bold] #S #[fg=#ffb347,bg=#0e0f0a] '
+set -g status-right '#[fg=#6a5832]#{?client_prefix,#[fg=#b25839] PREFIX ,}#[fg=#b09767]#H #[fg=#6a5832]| #[fg=#b89460]%b %d %H:%M '
+setw -g window-status-current-format '#[fg=#0e0f0a,bg=#ffb347,bold] #I:#W#{?window_zoomed_flag, Z,} #[fg=#ffb347,bg=#0e0f0a]'
+setw -g window-status-format '#[fg=#6a5832] #I:#W '
 setw -g window-status-separator ''
 
-# Pane borders
-set -g pane-border-style 'fg=#313244'
-set -g pane-active-border-style 'fg=#89b4fa'
+# Pane borders — warm grey inactive, phosphor afterglow active
+set -g pane-border-style 'fg=#3a342a'
+set -g pane-active-border-style 'fg=#b89460'
 
 # ---- Plugins ----
 set -g @plugin 'tmux-plugins/tpm'

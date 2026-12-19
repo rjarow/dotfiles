@@ -1,0 +1,31 @@
+# amber-crt-v3-c — oxblood & dijon
+# coral leaves orange family entirely (oxblood), gold goes dijon (yellow-mustard),
+# selection deepens to burgundy-brown. furthest from gruvbox.
+# vibe: vintage scientific instrument panel, walnut + brass + warning lamp.
+
+background = #0e0f0a
+foreground = #b09767
+
+cursor-color = #ffb347
+cursor-text = #0e0f0a
+
+selection-background = #3d1a1a
+selection-foreground = #ffe9b3
+
+palette = 0=#0e0f0a
+palette = 1=#a13030
+palette = 2=#8a9550
+palette = 3=#bea045
+palette = 4=#5f7d80
+palette = 5=#a06880
+palette = 6=#5fa080
+palette = 7=#b09767
+
+palette = 8=#3a342a
+palette = 9=#d04545
+palette = 10=#b8c060
+palette = 11=#d8b040
+palette = 12=#7ba898
+palette = 13=#cc8c9c
+palette = 14=#7ec8b0
+palette = 15=#ffe9b3

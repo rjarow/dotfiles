@@ -1,0 +1,28 @@
+# amber-crt-soft — desaturated amber variant, gentler on the eyes
+
+background = #0b0f0f
+foreground = #d8c88f
+
+cursor-color = #f0c674
+cursor-text = #0b0f0f
+
+selection-background = #3a2f1e
+selection-foreground = #f3d98b
+
+palette = 0=#0b0f0f
+palette = 1=#c94f3d
+palette = 2=#98c379
+palette = 3=#e5b567
+palette = 4=#5f8787
+palette = 5=#b16286
+palette = 6=#6a9a9a
+palette = 7=#d8c88f
+
+palette = 8=#3e4451
+palette = 9=#d65a31
+palette = 10=#b5bd68
+palette = 11=#f0c674
+palette = 12=#81a2be
+palette = 13=#d3869b
+palette = 14=#8ec07c
+palette = 15=#fff0a6

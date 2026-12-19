@@ -1,0 +1,35 @@
+# cruor — brutalist dystopia / public health advisory
+# Black ink, bone newsprint, blood warning. No warmth, no decay.
+# Tiered red: oxblood (base) → rust-bleed (transitional) → warning (spotlight).
+# Cool channels desaturated to steel and morgue green. Yellow as sodium lamp.
+
+# Spotlight red — the one flame moment.
+cursor-color = #cc1f2a
+cursor-text = #0a0a0a
+
+# Selection: deep oxblood ink, headline bone fg.
+selection-background = #3a0e10
+selection-foreground = #f0e8dc
+
+background = #0a0a0a
+foreground = #d4ccc0
+
+# Normal (0–7)
+palette = 0=#0a0a0a
+palette = 1=#7a1820
+palette = 2=#585c60
+palette = 3=#5a5640
+palette = 4=#3a4a5a
+palette = 5=#6a3a4a
+palette = 6=#5a7080
+palette = 7=#d4ccc0
+
+# Bright (8–15) — warmer/brighter peaks, structural ash on 8.
+palette = 8=#3a3838
+palette = 9=#cc1f2a
+palette = 10=#787c80
+palette = 11=#7c7858
+palette = 12=#5a6a7a
+palette = 13=#8a4a5a
+palette = 14=#7a90a0
+palette = 15=#f0e8dc

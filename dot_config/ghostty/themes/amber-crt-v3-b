@@ -1,0 +1,30 @@
+# amber-crt-v3-b — archival / sophisticated
+# pulls coral to terra cotta rust, gold to antique brass, selection to muted sepia.
+# vibe: archival library, vintage instrument panel at half-power.
+
+background = #0e0f0a
+foreground = #b09767
+
+cursor-color = #ffb347
+cursor-text = #0e0f0a
+
+selection-background = #3a2e1c
+selection-foreground = #ffe9b3
+
+palette = 0=#0e0f0a
+palette = 1=#b25839
+palette = 2=#8a9550
+palette = 3=#b89460
+palette = 4=#5f7d80
+palette = 5=#a06880
+palette = 6=#5fa080
+palette = 7=#b09767
+
+palette = 8=#3a342a
+palette = 9=#cc6638
+palette = 10=#b8c060
+palette = 11=#c89860
+palette = 12=#7ba898
+palette = 13=#cc8c9c
+palette = 14=#7ec8b0
+palette = 15=#ffe9b3

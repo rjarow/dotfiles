@@ -1,0 +1,28 @@
+# amber-crt-original — user's original palette (palette 7 = amber, 14 = green)
+
+background = #0b0f0f
+foreground = #e5c07b
+
+cursor-color = #ffaa00
+cursor-text = #0b0f0f
+
+selection-background = #4a3b22
+selection-foreground = #fff0a6
+
+palette = 0=#0b0f0f
+palette = 1=#d65a31
+palette = 2=#98c379
+palette = 3=#f0c674
+palette = 4=#5f8787
+palette = 5=#d3869b
+palette = 6=#6a9a9a
+palette = 7=#e5c07b
+
+palette = 8=#3e4451
+palette = 9=#ff6a3d
+palette = 10=#b5bd68
+palette = 11=#ffaa00
+palette = 12=#81a2be
+palette = 13=#ff9ac1
+palette = 14=#8ec07c
+palette = 15=#fff5b0
